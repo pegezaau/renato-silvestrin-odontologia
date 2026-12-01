@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Renato Silvestrin | Implantes e Estética do Sorriso em Passo Fundo/RS</title>
+<meta name="description" content="Dr. Renato Silvestrin, dentista em Passo Fundo/RS. Implantodontia e estética do sorriso com mais de 25 anos de experiência e atendimento pessoal. Agende sua avaliação pelo WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="Dr. Renato Silvestrin | Odontologia em Passo Fundo/RS">
+<meta property="og:description" content="Implantes dentários e estética do sorriso com atendimento pessoal e mais de 25 anos de experiência.">
+<meta property="og:image" content="foto-renato.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#152630;
+  --deep-2:#0E1B23;
+  --ink:#223140;
+  --body:#3D4E5C;
+  --silver:#B9C6CD;
+  --silver-soft:#D8E0E4;
+  --ivory:#F7F5F0;
+  --cream:#EFEAE0;
+  --mint:#7FAE9F;
+  --mint-deep:#3E7A68;
+  --line:rgba(21,38,48,.14);
+  --line-light:rgba(216,224,228,.22);
+  --wa:#22b358;
+  --radius:18px;
+  --serif:'Bitter',Georgia,serif;
+  --sans:'Figtree','Segoe UI',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--body);background:var(--ivory);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);color:var(--ink);font-weight:600;line-height:1.18}
+h2{font-size:clamp(1.8rem,3.4vw,2.5rem);margin-bottom:14px}
+h2 em,h1 em{font-style:italic;font-weight:500;color:var(--mint-deep)}
+.on-dark h1,.on-dark h2,.on-dark h3{color:var(--ivory)}
+.on-dark h1 em,.on-dark h2 em{color:var(--mint)}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--mint-deep);margin-bottom:16px}
+.on-dark .eyebrow{color:var(--mint)}
+.lead{font-size:1.08rem;max-width:620px}
+section{padding:88px 0}
+.sec-head{max-width:720px;margin-bottom:44px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head.center .lead{margin:0 auto}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:60;background:rgba(14,27,35,.97);backdrop-filter:blur(6px);border-bottom:1px solid var(--line-light)}
+.header-in{display:flex;align-items:center;gap:18px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:13px;color:var(--ivory)}
+.monogram{width:46px;height:46px;border:1.5px solid var(--silver);border-radius:12px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.05rem;letter-spacing:.06em;color:var(--silver-soft);flex:none}
+.brand-name{font-family:var(--serif);font-size:1.13rem;line-height:1.15;color:var(--ivory)}
+.brand-sub{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--silver)}
+nav.main{margin-left:auto;display:flex;gap:28px;align-items:center}
+nav.main a{color:var(--silver-soft);font-size:.95rem;font-weight:500}
+nav.main a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#fff;font-weight:600;font-size:1rem;padding:13px 24px;border-radius:999px;border:none;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease;box-shadow:0 8px 22px rgba(34,179,88,.28)}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.small{padding:10px 19px;font-size:.92rem}
+.btn.ghost{background:transparent;border:1.5px solid var(--silver);color:var(--ivory);box-shadow:none}
+#menuBtn{display:none;margin-left:auto;background:none;border:1.5px solid var(--silver);border-radius:10px;width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center}
+#menuBtn svg{width:22px;height:22px;stroke:var(--silver-soft)}
+#mobileMenu{display:none;background:var(--deep-2);border-top:1px solid var(--line-light);padding:10px 24px 20px}
+#mobileMenu a{display:block;color:var(--silver-soft);padding:11px 0;border-bottom:1px solid var(--line-light);font-weight:500}
+#mobileMenu.open{display:block}
+
+/* ---------- hero ---------- */
+.hero{background:linear-gradient(160deg,var(--deep) 55%,var(--deep-2));color:var(--silver-soft);padding:76px 0 84px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(127,174,159,.20),transparent 65%)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(2.3rem,4.6vw,3.4rem);margin-bottom:18px}
+.hero .sub{font-weight:600;font-size:1.16rem;color:var(--ivory);margin-bottom:12px}
+.hero p{max-width:540px;color:var(--silver-soft)}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px;align-items:center}
+.micro{font-size:.86rem;color:var(--silver);margin-top:12px}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.pill{border:1px solid var(--line-light);border-radius:999px;padding:8px 16px;font-size:.86rem;font-weight:500;color:var(--silver-soft);display:inline-flex;gap:8px;align-items:center}
+.pill svg{width:15px;height:15px;stroke:var(--mint);flex:none}
+.hero-visual{position:relative}
+.arch{border-radius:230px 230px 22px 22px;overflow:hidden;border:1px solid var(--line-light);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.arch img{width:100%;height:480px;object-fit:cover;object-position:center 30%}
+.hero-chip{position:absolute;left:-16px;bottom:34px;background:var(--ivory);color:var(--ink);border-radius:14px;padding:13px 18px;box-shadow:0 16px 34px rgba(0,0,0,.28);max-width:250px}
+.hero-chip strong{font-family:var(--serif);display:block;font-size:.98rem}
+.hero-chip span{font-size:.82rem;color:var(--body)}
+.hero-badge{position:absolute;right:-8px;top:26px;background:var(--deep);border:1px solid var(--silver);color:var(--silver-soft);border-radius:999px;padding:9px 17px;font-size:.82rem;font-weight:600;letter-spacing:.04em}
+
+/* ---------- dor ---------- */
+.dor{background:var(--ivory)}
+.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dor-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px}
+.dor-card svg{width:30px;height:30px;stroke:var(--mint-deep);margin-bottom:16px}
+.dor-card h3{font-size:1.16rem;margin-bottom:9px}
+.dor-card p{font-size:.97rem}
+
+/* ---------- servicos ---------- */
+.servicos{background:var(--cream)}
+.serv-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+.serv-card{background:var(--ivory);border:1px solid var(--line);border-radius:var(--radius);padding:32px 26px;grid-column:span 2;transition:transform .15s ease,box-shadow .15s ease}
+.serv-card:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(21,38,48,.10)}
+.serv-card:nth-child(4){grid-column:2/span 2}
+.serv-card svg{width:34px;height:34px;stroke:var(--mint-deep);margin-bottom:18px}
+.serv-card h3{font-size:1.2rem;margin-bottom:9px}
+.serv-card p{font-size:.96rem}
+.serv-num{font-family:var(--serif);font-style:italic;color:var(--mint-deep);font-size:.9rem;display:block;margin-bottom:10px}
+.serv-note{margin-top:28px;text-align:center;font-size:.95rem;color:var(--body)}
+.serv-note strong{color:var(--ink)}
+
+/* ---------- sobre ---------- */
+.sobre{background:var(--ivory)}
+.sobre-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:60px;align-items:center}
+.sobre-visual{position:relative}
+.sobre-arch{border-radius:250px 250px 22px 22px;overflow:hidden;border:1px solid var(--line)}
+.sobre-arch img{width:100%;height:560px;object-fit:cover;object-position:center 18%}
+.sobre-panel{position:absolute;left:22px;right:22px;bottom:22px;background:rgba(14,27,35,.92);border:1px solid var(--line-light);border-radius:16px;padding:18px 22px;color:var(--silver-soft)}
+.sobre-panel strong{font-family:var(--serif);color:var(--ivory);font-size:1.05rem;display:block}
+.sobre-panel span{font-size:.86rem}
+.float-card{position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 17px;box-shadow:0 14px 30px rgba(21,38,48,.16);font-size:.86rem;font-weight:600;color:var(--ink);display:flex;gap:9px;align-items:center}
+.float-card svg{width:17px;height:17px;stroke:var(--mint-deep);flex:none}
+.fc-1{top:34px;left:-14px}
+.fc-2{bottom:118px;right:-12px}
+.ficha{margin-top:28px;border-top:1px solid var(--line)}
+.ficha div{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.97rem}
+.ficha dt{font-weight:700;color:var(--ink);min-width:128px}
+.ficha dd{color:var(--body)}
+blockquote{font-family:var(--serif);font-style:italic;font-size:1.22rem;color:var(--ink);border-left:3px solid var(--mint);padding-left:20px;margin:26px 0;line-height:1.5}
+
+/* ---------- diferenciais ---------- */
+.dif{background:var(--deep);color:var(--silver-soft)}
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.dif-card{border:1px solid var(--line-light);border-radius:var(--radius);padding:28px 24px;background:rgba(255,255,255,.03)}
+.dif-card svg{width:30px;height:30px;stroke:var(--mint);margin-bottom:15px}
+.dif-card h3{font-size:1.1rem;margin-bottom:8px;color:var(--ivory)}
+.dif-card p{font-size:.94rem}
+
+/* ---------- passos ---------- */
+.passos{background:var(--ivory)}
+.passos-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:passo}
+.passo{padding:8px 4px}
+.passo .n{font-family:var(--serif);font-style:italic;font-size:2rem;color:var(--mint-deep);display:block;margin-bottom:8px}
+.passo h3{font-size:1.08rem;margin-bottom:7px}
+.passo p{font-size:.94rem}
+
+/* ---------- faq ---------- */
+.faq{background:var(--cream)}
+.faq-list{max-width:820px;margin:0 auto}
+details{background:var(--ivory);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;padding:0 24px}
+summary{cursor:pointer;font-family:var(--serif);font-weight:600;color:var(--ink);font-size:1.05rem;padding:19px 0;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);font-weight:300;font-size:1.5rem;color:var(--mint-deep)}
+details[open ] summary::after{content:"×"}
+details p{padding:0 0 20px;font-size:.97rem}
+
+/* ---------- contato ---------- */
+.contato{background:var(--ivory)}
+.contato-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:start}
+.chan{display:flex;gap:15px;align-items:flex-start;padding:17px 0;border-bottom:1px solid var(--line)}
+.chan svg{width:24px;height:24px;stroke:var(--mint-deep);flex:none;margin-top:3px}
+.chan .wa-ic{fill:var(--mint-deep);stroke:none}
+.chan strong{color:var(--ink);display:block;font-size:1rem}
+.chan span,.chan a{font-size:.96rem}
+.chan a{text-decoration:underline;text-underline-offset:3px}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px;box-shadow:0 18px 38px rgba(21,38,48,.07)}
+form h3{font-size:1.25rem;margin-bottom:6px}
+form .fsub{font-size:.94rem;margin-bottom:20px}
+label{display:block;font-weight:600;color:var(--ink);font-size:.9rem;margin:15px 0 6px}
+input,select,textarea{width:100%;font-family:var(--sans);font-size:1rem;color:var(--ink);background:var(--ivory);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+textarea{resize:vertical;min-height:96px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--mint);border-color:transparent}
+form .btn{width:100%;justify-content:center;margin-top:22px}
+.form-note{font-size:.84rem;text-align:center;margin-top:12px}
+
+/* ---------- cta final / footer ---------- */
+.cta-final{background:linear-gradient(150deg,var(--deep),var(--deep-2));text-align:center;padding:76px 0}
+.cta-final h2{max-width:640px;margin:0 auto 12px}
+.cta-final p{max-width:520px;margin:0 auto 28px;color:var(--silver-soft)}
+footer{background:var(--deep-2);color:var(--silver);padding:52px 0 30px;font-size:.93rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:36px;margin-bottom:36px}
+footer .brand-name{font-size:1.2rem}
+footer h4{font-family:var(--serif);color:var(--ivory);font-size:1rem;margin-bottom:12px}
+footer li{list-style:none;padding:4px 0}
+.footer-bottom{border-top:1px solid var(--line-light);padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.84rem}
+
+/* ---------- whatsapp flutuante ---------- */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:70;width:58px;height:58px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(34,179,88,.4)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+@media (max-width:960px){
+  nav.main{display:none}
+  #menuBtn{display:flex}
+  .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr}
+  .arch img{height:380px}
+  .sobre-arch img{height:460px}
+  .dor-grid{grid-template-columns:1fr}
+  .serv-grid{grid-template-columns:1fr 1fr}
+  .serv-card,.serv-card:nth-child(4){grid-column:span 1}
+  .serv-card:last-child{grid-column:span 2}
+  .dif-grid,.passos-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .fc-1{left:6px}.fc-2{right:6px}
+  section{padding:64px 0}
+}
+@media (max-width:560px){
+  .serv-grid,.dif-grid,.passos-grid{grid-template-columns:1fr}
+  .serv-card:last-child{grid-column:span 1}
+  .hero-chip{left:8px}
+  .float-card{font-size:.8rem;padding:10px 13px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio" aria-label="Dr. Renato Silvestrin">
+      <span class="monogram">RS</span>
+      <span>
+        <span class="brand-name">Dr. Renato Silvestrin</span><br>
+        <span class="brand-sub">Odontologia · Passo Fundo/RS</span>
+      </span>
+    </a>
+    <nav class="main" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#perguntas">Perguntas</a>
+      <a href="#contato">Contato</a>
+      <a class="btn small" href="https://wa.me/5554981359657?text=Ol%C3%A1%2C%20Dr.%20Renato.%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+        WhatsApp
+      </a>
+    </nav>
+    <button id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" aria-label="Menu móvel">
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#diferenciais">Diferenciais</a>
+    <a href="#perguntas">Perguntas</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero on-dark" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Implantodontia e estética do sorriso · Passo Fundo/RS</p>
+      <h1>Seu sorriso cuidado com <em>experiência</em> e calma</h1>
+      <p class="sub">Implantes dentários e estética do sorriso com atendimento pessoal, do início ao fim.</p>
+      <p>Com mais de 25 anos de experiência, o Dr. Renato Silvestrin atende cada paciente de forma individual, com tempo para ouvir, explicar cada etapa e construir um plano sob medida para o seu caso.</p>
+      <div class="hero-cta">
+        <a class="btn" href="https://wa.me/5554981359657?text=Ol%C3%A1%2C%20Dr.%20Renato.%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+          Agendar uma avaliação
+        </a>
+        <a class="btn ghost" href="#servicos">Conhecer os serviços</a>
+      </div>
+      <p class="micro">Quem responde é o próprio Dr. Renato. Sem compromisso.</p>
+      <div class="pills">
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-2.6L17 22l-1.5-8"/></svg>25+ anos de experiência</span>
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1-3.6 4-5.4 7.5-5.4s6.5 1.8 7.5 5.4"/></svg>Atendimento pessoal</span>
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Passo Fundo/RS</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="arch">
+        <img src="hero-clinica.jpg" alt="Ambiente de consultório odontológico moderno e acolhedor" width="1080" height="720">
+      </div>
+      <span class="hero-badge">Procedimentos premium</span>
+      <div class="hero-chip">
+        <strong>Implantes e estética do sorriso</strong>
+        <span>Planejamento individual para cada caso</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOR / EMPATIA -->
+<section class="dor">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Você não está sozinho</p>
+      <h2>Ir ao dentista pode ser uma experiência <em>tranquila</em></h2>
+      <p class="lead">Muita gente adia o cuidado com o sorriso por receio, vergonha ou uma dor que aparece sem avisar. Aqui, cada uma dessas situações é recebida com escuta e sem julgamentos.</p>
+    </div>
+    <div class="dor-grid">
+      <article class="dor-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M12 21c-4.5-2.8-8-6-8-10a5 5 0 0 1 8-3.6A5 5 0 0 1 20 11c0 4-3.5 7.2-8 10z"/></svg>
+        <h3>Medo de sentir dor</h3>
+        <p>É comum ter receio de procedimentos odontológicos. O atendimento é feito com calma, explicando cada passo antes de começar, para você se sentir seguro durante todo o tratamento.</p>
+      </article>
+      <article class="dor-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M4 13c1.5 3.4 4.5 5.5 8 5.5s6.5-2.1 8-5.5"/><path d="M6.5 10.5c.8 1 2 1.6 3.2 1.6M14.3 12.1c1.2 0 2.4-.6 3.2-1.6"/><circle cx="8" cy="6.5" r=".4" fill="currentColor"/><circle cx="16" cy="6.5" r=".4" fill="currentColor"/></svg>
+        <h3>Vergonha de sorrir</h3>
+        <p>Esconder o sorriso em fotos e conversas pesa no dia a dia. A estética do sorriso e a reabilitação oral existem para devolver função e confiança, no seu ritmo e com um plano feito para você.</p>
+      </article>
+      <article class="dor-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+        <h3>Uma dor que não espera</h3>
+        <p>Dor de dente não escolhe hora. As urgências são atendidas pessoalmente pelo Dr. Renato: chame no WhatsApp, explique o que está sentindo e receba as orientações para o seu caso.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow">Serviços</p>
+      <h2>Tratamentos para cada etapa do seu <em>sorriso</em></h2>
+      <p class="lead">Da recuperação de um dente perdido ao cuidado estético completo, sempre com planejamento individual.</p>
+    </div>
+    <div class="serv-grid">
+      <article class="serv-card">
+        <span class="serv-num">01</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M8 3h8l-.7 4H8.7L8 3z"/><path d="M9.2 7 10 21M14.8 7 14 21M9.6 10.5h4.8M10 14h4M10.4 17.5h3.2"/></svg>
+        <h3>Implantes dentários</h3>
+        <p>Reposição de dentes perdidos com planejamento cuidadoso, para recuperar a mastigação, a fala e a segurança ao sorrir.</p>
+      </article>
+      <article class="serv-card">
+        <span class="serv-num">02</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M12 4l1.4 3.6L17 9l-3.6 1.4L12 14l-1.4-3.6L7 9l3.6-1.4L12 4z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z"/></svg>
+        <h3>Estética do sorriso</h3>
+        <p>Dentística dedicada à harmonia do sorriso, com atenção à forma, à cor e ao equilíbrio de cada dente, sempre com naturalidade.</p>
+      </article>
+      <article class="serv-card">
+        <span class="serv-num">03</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M12 3l7 3v6c0 4.2-3 7.4-7 9-4-1.6-7-4.8-7-9V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>
+        <h3>Reabilitação oral</h3>
+        <p>Recuperação completa da função e da estética da boca, combinando as frentes de tratamento em um único plano organizado.</p>
+      </article>
+      <article class="serv-card">
+        <span class="serv-num">04</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+        <h3>Urgências odontológicas</h3>
+        <p>Dor intensa, dente quebrado ou outro imprevisto: as urgências são atendidas pessoalmente pelo Dr. Renato. Chame no WhatsApp.</p>
+      </article>
+      <article class="serv-card">
+        <span class="serv-num">05</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><rect x="5.5" y="4" width="13" height="17" rx="2"/><path d="M9 4.5V3h6v1.5M9 11l2 2 4-4.5M9 17.5h6"/></svg>
+        <h3>Avaliação e plano personalizado</h3>
+        <p>Uma primeira conversa para entender o seu caso, examinar com calma e desenhar um plano de tratamento claro, etapa por etapa.</p>
+      </article>
+    </div>
+    <p class="serv-note">Atendimento em <strong>Passo Fundo/RS</strong>. O Dr. Renato também atende em <strong>Erechim/RS</strong>: combine o melhor local pelo WhatsApp.</p>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-visual">
+      <div class="sobre-arch">
+        <img src="foto-renato.jpg" alt="Dr. Renato Silvestrin em seu consultório, de jaleco branco, sentado à mesa" width="512" height="640">
+      </div>
+      <span class="float-card fc-1"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-2.6L17 22l-1.5-8"/></svg>25+ anos de experiência</span>
+      <span class="float-card fc-2"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Passo Fundo/RS</span>
+      <div class="sobre-panel">
+        <strong>Dr. Renato Silvestrin</strong>
+        <span>Implantodontia e dentística · Atendimento pessoal</span>
+      </div>
+    </div>
+    <div>
+      <p class="eyebrow">Sobre o Dr. Renato</p>
+      <h2>Quem cuida do seu sorriso é <em>ele mesmo</em></h2>
+      <p>Com mais de 25 anos de experiência em odontologia, o Dr. Renato Silvestrin construiu sua prática em Passo Fundo/RS com um princípio simples: cada paciente é atendido por ele, pessoalmente, da primeira conversa ao acompanhamento final.</p>
+      <blockquote>Cada sorriso tem uma história. O trabalho dele é ouvir essa história antes de propor qualquer tratamento.</blockquote>
+      <p>Sua atuação é dedicada à implantodontia e à dentística, a área da estética do sorriso, com procedimentos premium e planejamento individual para casos de reabilitação oral. Em novembro de 2026, o consultório renovou sua identidade visual, marcando uma nova fase da mesma trajetória de cuidado.</p>
+      <dl class="ficha">
+        <div><dt>Nome</dt><dd>Dr. Renato Silvestrin</dd></div>
+        <div><dt>Especialidades</dt><dd>Implantodontia e dentística (estética do sorriso)</dd></div>
+        <div><dt>Experiência</dt><dd>Mais de 25 anos de odontologia</dd></div>
+        <div><dt>Atendimento</dt><dd>Passo Fundo/RS · também atende em Erechim/RS</dd></div>
+        <div><dt>Instagram</dt><dd>@dr.renato_silvestrin</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="dif on-dark" id="diferenciais">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Diferenciais</p>
+      <h2>Por que tratar com o <em>Dr. Renato</em></h2>
+    </div>
+    <div class="dif-grid">
+      <article class="dif-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1-3.6 4-5.4 7.5-5.4s6.5 1.8 7.5 5.4"/></svg>
+        <h3>Atendimento pessoal</h3>
+        <p>Você é atendido pelo Dr. Renato do início ao fim: na avaliação, no tratamento e no acompanhamento. Nada de rodízio de profissionais.</p>
+      </article>
+      <article class="dif-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-2.6L17 22l-1.5-8"/></svg>
+        <h3>25+ anos de experiência</h3>
+        <p>Uma trajetória longa em odontologia, com prática consolidada em implantes e estética do sorriso em Passo Fundo e região.</p>
+      </article>
+      <article class="dif-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M12 4l1.4 3.6L17 9l-3.6 1.4L12 14l-1.4-3.6L7 9l3.6-1.4L12 4z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z"/></svg>
+        <h3>Procedimentos premium</h3>
+        <p>Implantodontia e dentística com planejamento detalhado e acabamento cuidadoso, pensados para durar e para parecer naturais.</p>
+      </article>
+      <article class="dif-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+        <h3>Urgências com ele</h3>
+        <p>Em uma urgência, quem atende é o próprio Dr. Renato. Você fala direto com quem vai cuidar do seu caso, sem intermediários.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PASSOS -->
+<section class="passos">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Como funciona</p>
+      <h2>Começar é mais <em>simples</em> do que parece</h2>
+    </div>
+    <div class="passos-grid">
+      <div class="passo">
+        <span class="n">01</span>
+        <h3>Conversa no WhatsApp</h3>
+        <p>Você chama no WhatsApp e conta o que precisa: uma avaliação, uma dúvida ou uma urgência. Quem responde é o Dr. Renato.</p>
+      </div>
+      <div class="passo">
+        <span class="n">02</span>
+        <h3>Avaliação pessoal</h3>
+        <p>Na consulta, ele examina o seu caso com calma, ouve suas queixas e explica as possibilidades com clareza.</p>
+      </div>
+      <div class="passo">
+        <span class="n">03</span>
+        <h3>Plano personalizado</h3>
+        <p>Você recebe um plano de tratamento feito para o seu caso, com as etapas organizadas e sem compromisso.</p>
+      </div>
+      <div class="passo">
+        <span class="n">04</span>
+        <h3>Tratamento e acompanhamento</h3>
+        <p>O tratamento é realizado por ele, com acompanhamento próximo em cada etapa, até a conclusão do seu caso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="perguntas">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow">Perguntas frequentes</p>
+      <h2>Dúvidas <em>comuns</em> de quem chega</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Vocês atendem urgências odontológicas?</summary>
+        <p>Sim. Dor intensa, dente quebrado e outros imprevistos são atendidos pessoalmente pelo Dr. Renato. Chame no WhatsApp (54) 98135-9657, explique o que está acontecendo e receba as orientações para o seu caso.</p>
+      </details>
+      <details>
+        <summary>O Dr. Renato também atende em Erechim?</summary>
+        <p>Sim, ele também atende em Erechim/RS, além do consultório em Passo Fundo/RS. Pelo WhatsApp, vocês combinam o local e o horário mais convenientes para você.</p>
+      </details>
+      <details>
+        <summary>Como faço para agendar uma avaliação?</summary>
+        <p>É só chamar no WhatsApp (54) 98135-9657 ou enviar a mensagem pelo formulário desta página. Quem responde é o próprio Dr. Renato, e vocês combinam juntos o melhor horário.</p>
+      </details>
+      <details>
+        <summary>Como funciona a primeira avaliação?</summary>
+        <p>É uma conversa tranquila: o Dr. Renato ouve o que você procura, examina o seu caso e explica as possibilidades. A partir daí, ele monta um plano personalizado, com as etapas claras, para você decidir sem pressa e sem compromisso.</p>
+      </details>
+      <details>
+        <summary>Quais são as especialidades do Dr. Renato?</summary>
+        <p>Implantodontia, para reposição de dentes perdidos, e dentística, a área dedicada à estética do sorriso. As duas frentes se combinam nos casos de reabilitação oral completa.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Contato</p>
+      <h2>Fale direto com o <em>Dr. Renato</em></h2>
+      <p class="lead">Envie sua mensagem pelo formulário ou use um dos canais abaixo. Suas informações já chegam organizadas para ele.</p>
+    </div>
+    <div class="contato-grid">
+      <div>
+        <div class="chan">
+          <svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+          <div>
+            <strong>WhatsApp</strong>
+            <a href="https://wa.me/5554981359657" target="_blank" rel="noopener">(54) 98135-9657</a>
+            <span> · resposta pessoal do Dr. Renato</span>
+          </div>
+        </div>
+        <div class="chan">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
+          <div>
+            <strong>Instagram</strong>
+            <a href="https://www.instagram.com/dr.renato_silvestrin" target="_blank" rel="noopener">@dr.renato_silvestrin</a>
+          </div>
+        </div>
+        <div class="chan">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <div>
+            <strong>Atendimento</strong>
+            <span>Passo Fundo/RS · também atende em Erechim/RS</span>
+          </div>
+        </div>
+      </div>
+      <form id="formContato" novalidate>
+        <h3>Envie sua mensagem</h3>
+        <p class="fsub">Preencha e toque em enviar: a mensagem abre pronta no WhatsApp do Dr. Renato.</p>
+        <label for="f-nome">Seu nome</label>
+        <input id="f-nome" name="nome" type="text" placeholder="Como posso te chamar?" autocomplete="name">
+        <label for="f-fone">Seu telefone (opcional)</label>
+        <input id="f-fone" name="telefone" type="tel" placeholder="(54) 90000-0000" autocomplete="tel">
+        <label for="f-assunto">Assunto</label>
+        <select id="f-assunto" name="assunto">
+          <option>Implantes dentários</option>
+          <option>Estética do sorriso</option>
+          <option>Reabilitação oral</option>
+          <option>Urgência odontológica</option>
+          <option>Avaliação e plano personalizado</option>
+          <option>Outro assunto</option>
+        </select>
+        <label for="f-msg">Mensagem</label>
+        <textarea id="f-msg" name="mensagem" placeholder="Conte, com suas palavras, o que você procura..."></textarea>
+        <button class="btn" type="submit">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+          Enviar pelo WhatsApp
+        </button>
+        <p class="form-note">Sem compromisso. Suas informações vão só para o WhatsApp do consultório.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final on-dark">
+  <div class="wrap">
+    <p class="eyebrow">Dê o primeiro passo</p>
+    <h2>Seu sorriso merece esse <em>cuidado</em></h2>
+    <p>Agende uma avaliação e converse pessoalmente com o Dr. Renato sobre o seu caso.</p>
+    <a class="btn" href="https://wa.me/5554981359657?text=Ol%C3%A1%2C%20Dr.%20Renato.%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+      Chamar no WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#inicio">
+          <span class="monogram">RS</span>
+          <span>
+            <span class="brand-name">Dr. Renato Silvestrin</span><br>
+            <span class="brand-sub">Odontologia · Passo Fundo/RS</span>
+          </span>
+        </a>
+        <p style="margin-top:16px;max-width:340px">Implantodontia e estética do sorriso com atendimento pessoal e mais de 25 anos de experiência.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#perguntas">Perguntas frequentes</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li>WhatsApp: <a href="https://wa.me/5554981359657" target="_blank" rel="noopener">(54) 98135-9657</a></li>
+          <li>Instagram: <a href="https://www.instagram.com/dr.renato_silvestrin" target="_blank" rel="noopener">@dr.renato_silvestrin</a></li>
+          <li>Passo Fundo/RS</li>
+          <li>Também atende em Erechim/RS</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dr. Renato Silvestrin · Odontologia</span>
+      <span>Passo Fundo/RS · Erechim/RS</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5554981359657?text=Ol%C3%A1%2C%20Dr.%20Renato.%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+
+<script>
+(function(){
+  var btn = document.getElementById('menuBtn');
+  var menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      btn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var form = document.getElementById('formContato');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nome = document.getElementById('f-nome').value.trim();
+    var fone = document.getElementById('f-fone').value.trim();
+    var assunto = document.getElementById('f-assunto').value;
+    var msg = document.getElementById('f-msg').value.trim();
+    var linhas = [];
+    linhas.push('Olá, Dr. Renato.' + (nome ? ' Meu nome é ' + nome + '.' : ''));
+    if(fone) linhas.push('Telefone: ' + fone);
+    linhas.push('Assunto: ' + assunto);
+    if(msg) linhas.push('Mensagem: ' + msg);
+    var url = 'https://wa.me/5554981359657?text=' + encodeURIComponent(linhas.join('\n'));
+    window.open(url, '_blank');
+  });
+})();
+</script>
+</body>
+</html>
